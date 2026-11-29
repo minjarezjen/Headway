@@ -3,10 +3,12 @@ from db import get_db_connection
 
 app = Flask(__name__)
 
-@app.route("/")
+#HOMEPAGE
+@app.route("/") 
 def home():
     return "Welcome to Headway!"
 
+#TEST DATABASE CONNECTION PAGE
 @app.route("/test-db")
 def test_db():
     with get_db_connection() as conn:
